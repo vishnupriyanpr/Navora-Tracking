@@ -4,7 +4,7 @@
 // replace the URL below with your Railway WebSocket URL.
 // Format: wss://YOUR-APP-NAME.railway.app
 // ═══════════════════════════════════════════════════════════════
-const WS_URL = "wss://YOUR-APP.railway.app";
+const WS_URL = "wss://navora-tracking-production.up.railway.app/";
 
 // ═══════════════════════════════════════════════════════════════
 // Shipment ID from URL query parameter
